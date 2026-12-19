@@ -1,9 +1,9 @@
 # Besiege Music
 
-<img src="Music/Resources/Thumbnail.png" alt="thumbnail" width="200" align="right">
+<img src="Music/Resources/Thumbnail.png" alt="Besiege Music mod logo" width="200" align="right">
 
 Twelve instrument blocks, and a thirteenth that turns a MIDI file into a machine that
-plays them, in [Besiege](https://store.steampowered.com/app/346010/Besiege/).
+plays them, a mod for [Besiege](https://store.steampowered.com/app/346010/Besiege/).
 
 Piano, guitar, bass, strings, brass, woodwind, plucked, mallets, drums, cymbals,
 an FM synth and Braids. Each
