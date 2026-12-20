@@ -25,6 +25,8 @@ changes, and without that mod you get the stock timers exactly as before.
 optional here. With it the blocks get a panel docked under the block mapper;
 without it they use Besiege's ordinary mapper and everything still works.
 
+**[Subscribe on the Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3794247336)**
+
 ## Install
 
 Either subscribe to the mod on Steam, or if you don't use Steam you can clone the repo then:
